@@ -45,7 +45,7 @@ export default function Cart() {
           <div className="list-group mb-3">
             {cart.map(item => (
               <div key={item._id} className="list-group-item d-flex align-items-center">
-                <img src={item.image || "/images/placeholder.png"} alt="" style={{ width: 96, height: 64, objectFit: "cover", borderRadius: 6 }} />
+                <img src={item.image || "/images/lap.jpeg"} alt="" style={{ width: 96, height: 64, objectFit: "cover", borderRadius: 6 }} />
                 <div className="ms-3 me-auto">
                   <div className="fw-bold">{item.name}</div>
                   <div className="text-muted">${item.price}</div>
